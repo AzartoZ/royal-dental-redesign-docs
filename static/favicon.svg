@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Royal Dental">
+  <rect width="64" height="64" rx="16" fill="#0C2329"/>
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="none" stroke="#C5A059" stroke-width="1.75" stroke-opacity="0.85"/>
+  <text x="32" y="40" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="600" letter-spacing="1" fill="#F7F5F0">RD</text>
+  <circle cx="32" cy="14" r="2.2" fill="#C5A059"/>
+</svg>
