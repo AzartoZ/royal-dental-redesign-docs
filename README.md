@@ -2,8 +2,15 @@
 
 Kompletna tehnička, dizajnerska i procesna dokumentacija redizajna sajta za **Stomatološku ordinaciju Royal Dental — Dr Nebojša Ničić** (`stomatolog-novi-sad.rs`, Novi Sad), izvedenog kroz **višefazni sistem specijalizovanih AI agenata** — od pasivnog audita i prodajnog outreach mejla (**Faza 1**) do arhitekture, 3D modelovanja u Blenderu 5.3.1, full-stack izrade u Python/FastAPI-ju i dvostepenog QA Launch Gate procesa (**Faza 2**).
 
+> ### 🌐 Live Preview Sajta (GitHub Pages) + Izvorni Kod
+> - **Pogledaj redizajnirani sajt uživo u pregledaču:** **[https://azartoz.github.io/royal-dental-redesign-docs/](https://azartoz.github.io/royal-dental-redesign-docs/)**  
+>   *(Uključuje 3D Blender porcelanski zub, dugme „Interaktivni 3D pregled“ za 360° rotaciju mišem/prstom, SR `Fraunces` + `Plus Jakarta Sans` tipografiju, filtriranje 9 usluga, ARIA tabove cenovnika i interaktivni demo režim forme.)*
+> - **Kompletan full-stack izvorni kod (FastAPI + SQLite + Frontend + 14 Pytest testova):** **[`./site/`](./site/)**
+
 <p align="center">
-  <img src="./assets/hero-tooth-poster.png" alt="Blender 5.3.1 3D porcelanski zub sa šampanj-zlatnim orbitalnim prstenovima" width="360" />
+  <a href="https://azartoz.github.io/royal-dental-redesign-docs/">
+    <img src="./assets/hero-tooth-poster.png" alt="Blender 5.3.1 3D porcelanski zub sa šampanj-zlatnim orbitalnim prstenovima — Klikni za Live Preview" width="360" />
+  </a>
 </p>
 
 ---
