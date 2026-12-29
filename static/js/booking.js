@@ -1,5 +1,5 @@
 /**
- * Royal Dental Novi Sad — Booking & Contact Form Controller
+ * NovaDent Studio Novi Sad — Booking & Contact Form Controller
  * Connects to POST /api/appointments and POST /api/contact
  * Full client UX validation, loading/error/success states, safe DOM textContent rendering.
  */
@@ -54,8 +54,8 @@ function renderStatusBanner(bannerEl, { type, message, referenceLabel, reference
     const helpP = document.createElement('p');
     helpP.append('Možete nas pozvati direktno na ');
     const phoneLink = document.createElement('a');
-    phoneLink.href = 'tel:+38163395432';
-    phoneLink.textContent = '063/39-54-32';
+    phoneLink.href = 'tel:+381600000000';
+    phoneLink.textContent = '060/000-0000';
     helpP.appendChild(phoneLink);
     helpP.append('.');
     bannerEl.appendChild(helpP);
@@ -85,7 +85,7 @@ function validateAppointmentPayload(payload) {
   }
 
   if (!payload.phone || !PHONE_REGEX.test(payload.phone)) {
-    errors.phone = 'Unesite ispravan broj telefona (npr. 063 395 432).';
+    errors.phone = 'Unesite ispravan broj telefona (npr. 060 000 0000).';
   }
 
   if (payload.email && !EMAIL_REGEX.test(payload.email)) {
@@ -184,22 +184,6 @@ async function submitJsonForm({
   }
 
   setButtonLoading(submitBtn, true, defaultBtnText);
-
-  if (window.location.hostname.endsWith('.github.io')) {
-    window.setTimeout(() => {
-      setButtonLoading(submitBtn, false, defaultBtnText);
-      form.reset();
-      const demoPrefix = referenceKey === 'booking_id' ? 'RD-PREVIEW' : 'INQ-PREVIEW';
-      const demoCode = `${demoPrefix}-${Math.random().toString(36).slice(2, 8).toUpperCase()}`;
-      renderStatusBanner(statusEl, {
-        type: 'success',
-        message: `${defaultSuccessMessage} (GitHub Pages statički demo prikaz — u punoj FastAPI verziji zahtev se snima u SQLite bazu i šalje mejlom.)`,
-        referenceLabel,
-        referenceId: demoCode,
-      });
-    }, 380);
-    return;
-  }
 
   try {
     const response = await fetch(endpoint, {

@@ -1,5 +1,5 @@
 /**
- * Royal Dental Novi Sad — 3D Dental Centerpiece & Tactile Depth Motion
+ * NovaDent Studio Novi Sad — 3D Dental Centerpiece & Tactile Depth Motion
  * - Smooth VP9 alpha WebM loop with instant WebP LCP poster
  * - Interactive 3D Inspection mode (drag-to-rotate 360° pointer scrubbing + stage 3D tilt + keyboard arrows)
  * - Subtle desktop-only parallax on floating Hero glass cards
