@@ -1,6 +1,6 @@
-# Stomatološka ordinacija Royal Dental — Dr Nebojša Ničić (Novi Sad)
+# Stomatološka ordinacija NovaDent Studio — dr Milan Kovačević (demo) (Novi Sad)
 
-Produkcijski FastAPI + SQLite backend i serviranje statičkog frontenda za sajt ordinacije **Royal Dental** (`Teodora Pavlovića 9, 21102 Novi Sad`).
+Produkcijski FastAPI + SQLite backend i serviranje statičkog frontenda za sajt ordinacije **NovaDent Studio** (`Bulevar Primera 12 (demo), 21000 Novi Sad`).
 
 ## Zahtevi
 
@@ -46,4 +46,4 @@ Produkcijski šabloni nalaze se u `deploy/`:
 - `deploy/nginx.conf.example`
 - `deploy/_headers.example`
 
-> **Bezbednosna napomena:** Nikada ne komituj `.env`, SQLite bazu ni `data/outbox/` u git. Pri povezivanju produkcijskog domena `stomatolog-novi-sad.rs`, **ne menjaj postojeće `MX` zapise**.
+> **Bezbednosna napomena:** Nikada ne komituj `.env`, SQLite bazu ni `data/outbox/` u git. Pri povezivanju produkcijskog domena `novadent-demo.example`, **ne menjaj postojeće `MX` zapise**.

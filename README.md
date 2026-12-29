@@ -1,6 +1,6 @@
-# Royal Dental Novi Sad — End-to-End Redizajn Sajta & Multi-Agent Dokumentacija
+# NovaDent Studio Novi Sad — Inženjerska i Dizajnerska Dokumentacija Redizajna Sajta
 
-Kompletna tehnička, dizajnerska i procesna dokumentacija redizajna sajta za **Stomatološku ordinaciju Royal Dental — Dr Nebojša Ničić** (`stomatolog-novi-sad.rs`, Novi Sad), izvedenog kroz **višefazni sistem specijalizovanih AI agenata** — od pasivnog audita i prodajnog outreach mejla (**Faza 1**) do arhitekture, 3D modelovanja u Blenderu 5.3.1, full-stack izrade u Python/FastAPI-ju i dvostepenog QA Launch Gate procesa (**Faza 2**).
+Kompletna tehnička, dizajnerska i QA dokumentacija redizajna sajta za **Stomatološku ordinaciju NovaDent Studio — dr Milan Kovačević (demo)** (`novadent-demo.example`, Novi Sad) — od pasivne tehničke revizije starog sajta do nove full-stack arhitekture (Python 3.12 + FastAPI + SQLite), 3D modelovanja u Blenderu 5.3.1 i dvostepene QA verifikacije.
 
 > ### 🌐 Live Preview Sajta (GitHub Pages) + Izvorni Kod
 > - **Pogledaj redizajnirani sajt uživo u pregledaču:** **[https://azartoz.github.io/royal-dental-redesign-docs/](https://azartoz.github.io/royal-dental-redesign-docs/)**  
@@ -19,26 +19,22 @@ Kompletna tehnička, dizajnerska i procesna dokumentacija redizajna sajta za **S
 
 | Poglavlje | Opis sadržaja |
 | :--- | :--- |
-| **[01 — End-to-End Proces (Od Audita do Lansiranja)](./docs/01-end-to-end-proces.md)** | Hronološki tok celog projekta korak po korak: kako je uočen problem na starom sajtu, kako su agenti predavali posao jedan drugom i kako je zatvoren QA ciklus. |
-| **[02 — Sistem i Orkestracija AI Agenata](./docs/02-sistem-agenata.md)** | Detaljna arhitektura svih **7 agenata** (Faza 1 + Faza 2), zlatna pravila (`AGENTS.md`), progresivno učitavanje veština (`SKILL.md`) i handoff protokol preko fajlova. |
-| **[03 — Dizajn Sistem, SR Tipografija i Blender 3D UI](./docs/03-dizajn-tipografija-i-3d-ui.md)** | Vizuelni pravac, WCAG 2.1 AA/AAA kontrast paleta, srpska `latin-ext` tipografija (`Fraunces` + `Plus Jakarta Sans`), Blender 5.3.1 → VP9 Alpha WebM pipeline i interaktivni 3D UI. |
-| **[04 — Tehnička Arhitektura (Frontend + FastAPI Backend)](./docs/04-arhitektura-frontend-i-backend.md)** | Modularni CSP-čist frontend, Python 3.12 + FastAPI + SQLite WAL backend, API ugovori, zaštita od spama i spoofing-a, bezbednosni HTTP headeri i uputstvo za pokretanje/deploy. |
-| **[05 — QA Izveštaj, Testovi i Rešavanje Bagova](./docs/05-qa-izvestaj-i-rezultati.md)** | Dokaz o ispravci svih mana starog sajta, svih 14 automatizovanih `pytest` testova, analiza 7 ulovljenih QA nalaza (`NO-GO` → Fix → `GO_WITH_MINOR_NOTES`) i pre-launch lista. |
+| **[01 — Inženjerski Proces (Od Tehničke Revizije do Lansiranja)](./docs/01-end-to-end-proces.md)** | Hronološki tok projekta: uočene tehničke i konverzione mane starog sajta, prikupljanje verifikovanih podataka, izbor arhitekture i zatvaranje QA ciklusa. |
+| **[02 — Dizajn Sistem, SR Tipografija i Blender 3D UI](./docs/02-dizajn-tipografija-i-3d-ui.md)** | Vizuelni pravac, WCAG 2.1 AA/AAA kontrast paleta, srpska `latin-ext` tipografija (`Fraunces` + `Plus Jakarta Sans`), Blender 5.3.1 → VP9 Alpha WebM pipeline i interaktivni 3D UI. |
+| **[03 — Tehnička Arhitektura (Frontend + FastAPI Backend)](./docs/03-arhitektura-frontend-i-backend.md)** | Modularni CSP-čist frontend, Python 3.12 + FastAPI + SQLite WAL backend, API ugovori, zaštita od spama i spoofing-a, bezbednosni HTTP headeri i uputstvo za pokretanje/deploy. |
+| **[04 — QA Izveštaj, Testovi i Rešavanje Bagova](./docs/04-qa-izvestaj-i-rezultati.md)** | Dokaz o ispravci svih mana starog sajta, svih 14 automatizovanih `pytest` testova, analiza 7 rešenih QA nalaza (`NO-GO` → Fix → `GO_WITH_MINOR_NOTES`) i pre-launch lista. |
 
-### Izvorni handoff artefakti agenata (`docs/artifacts/`)
-Autentični dokumenti koje su agenti generisali i koristili za međusobnu predaju posla tokom izrade:
-- [`01-lead-scout-audit.md`](./docs/artifacts/01-lead-scout-audit.md) — Pasivni mini-audit starog sajta (Agent 8: `lead-scout`)
-- [`02-outreach-email.md`](./docs/artifacts/02-outreach-email.md) — Personalizovani prodajni mejl i follow-up sekvenca (Agent 9: `outreach`)
-- [`03-pm-brief.md`](./docs/artifacts/03-pm-brief.md) — Projektni brief, scope i verifikovani podaci ordinacije (Agent 1: `pm-architect`)
-- [`04-ui-ux-motion-design-spec.md`](./docs/artifacts/04-ui-ux-motion-design-spec.md) — Kompletna UI/UX, token i 3D motion specifikacija (Agent 2: `ui-ux-motion`)
-- [`05-architecture-plan.md`](./docs/artifacts/05-architecture-plan.md) — Full-stack arhitektura, API šeme, CSP i deploy plan (Agent 1 + Agent 4: `backend-devops`)
-- [`06-qa-launch-gate-report.md`](./docs/artifacts/06-qa-launch-gate-report.md) — Zvanični QA & Re-QA Launch Gate izveštaj (Agent 5: `qa-perf`)
+### Referentne projektne specifikacije (`docs/specs/`)
+- [`01-projektni-brief.md`](./docs/specs/01-projektni-brief.md) — Projektni brief, obim rada i verifikovani podaci ordinacije
+- [`02-dizajn-sistem.md`](./docs/specs/02-dizajn-sistem.md) — Kompletna UI/UX, token i 3D motion specifikacija
+- [`03-tehnicka-arhitektura.md`](./docs/specs/03-tehnicka-arhitektura.md) — Full-stack arhitektura, API šeme, CSP i deploy plan
+- [`04-qa-izvestaj.md`](./docs/specs/04-qa-izvestaj.md) — Zvanični QA Launch Gate izveštaj
 
 ---
 
 ## Transformacija sajta: Stari sajt vs. Nova verzija
 
-| Oblast | Stari sajt (`stomatolog-novi-sad.rs`) | Nova verzija (Faza 2 Redizajn) |
+| Oblast | Stari sajt (`novadent-demo.example`) | Nova verzija (Redizajn) |
 | :--- | :--- | :--- |
 | **SEO `<meta description>`** | Presečen tekst: *„...trudi da izađe Nastavi sa čitanjem »“* | Potpun konverzioni opis (`153` znaka) sa lokacijom, besplatnim pregledom i telefonom |
 | **Glavni `<h1>` naslov** | `<h1>Radno vreme:</h1>` | `<h1>Stomatološka ordinacija u Novom Sadu — intervencije bez bola</h1>` |
@@ -52,34 +48,10 @@ Autentični dokumenti koje su agenti generisali i koristili za međusobnu predaj
 
 ---
 
-## Vizuelni tok rada svih agenata (Pipeline)
-
-```mermaid
-flowchart TD
-    subgraph F1["FAZA 1 — Akvizicija i priprema (Prodaja)"]
-        A8["Agent 8: lead-scout<br/>Pasivni javni audit (3 mane)"] -->|leads.csv + audit.md| A9["Agent 9: outreach<br/>SR personalizovani mejl + 2 follow-upa"]
-    end
-
-    subgraph F2["FAZA 2 — Izrada full-stack + 3D sajta (Delivery)"]
-        A1["Agent 1: pm-architect<br/>Verifikacija činjenica, Scope & Stack"] -->|brief.md + architecture.md| A2["Agent 2: ui-ux-motion<br/>Design Tokens + Blender 5.3.1 3D render"]
-        A2 -->|design-spec.md + WebM/WebP/GLB| A3["Agent 3: frontend<br/>HTML5, CSS3, 3D UI, ARIA, Schema.org"]
-        A2 -->|architecture.md + CSP zahtevi| A4["Agent 4: backend-devops<br/>FastAPI, SQLite, Validacija, Security, Pytest"]
-        A3 -->|static/*| A5["Agent 5: qa-perf<br/>Prvi QA prolaz"]
-        A4 -->|app/* + tests/*| A5
-        A5 -->|NO-GO: 1 High + 3 Med + 3 Low| FIX["Paralelna popravka<br/>Frontend + Backend/DevOps"]
-        FIX -->|14/14 pytest PASS + MIME fix| REQA["Agent 5: qa-perf (Re-QA)<br/>0 otvorenih nalaza → GO_WITH_MINOR_NOTES"]
-    end
-
-    A9 -->|Klijent / Demo projekat| A1
-```
-
----
-
 ## Ključne brojke projekta
 
-- **Ukupno aktiviranih agenata:** `7` (`2` u Fazi 1 + `5` u Fazi 2)
 - **Verifikovani podaci ordinacije:** `9` stomatoloških oblasti, `5` kategorija cenovnika (`19` stavki), `3` autentične recenzije pacijenata, `0` izmišljenih podataka
 - **3D Web Media budžet:** `hero-tooth.webm` = **`304.19 KB`** (`VP9 yuva420p` providni alpha kanal), `hero-tooth-poster.webp` = **`28.75 KB`**, `hero-tooth.glb` = **`127.07 KB`** (Draco kompresija)
 - **Ukupna težina početne strane (bez videa):** `~174.3 KB` nekompresovano (`~478.5 KB` sa celim 3D videom)
 - **Automatizovani backend i security testovi:** **`14 / 14 PASSED`** (`pytest`)
-- **QA Launch Gate:** `7` otkrivenih nalaza u prvom krugu → svih **`7 / 7` zatvoreno (`resolved`)** u Re-QA krugu
+- **QA Launch Gate:** `7` otkrivenih nalaza u prvom krugu → svih **`7 / 7` zatvoreno (`resolved`)** u ponovljenoj QA verifikaciji

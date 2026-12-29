@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
-Sitemap: https://www.stomatolog-novi-sad.rs/sitemap.xml
+Sitemap: https://novadent-demo.example/sitemap.xml

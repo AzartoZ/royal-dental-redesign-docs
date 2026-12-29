@@ -1,5 +1,5 @@
 /**
- * Royal Dental Novi Sad — Main UI Interactions
+ * NovaDent Studio Novi Sad — Main UI Interactions
  * Mobile drawer, ARIA tabs (Cenovnik & Forma), service filter, auto-select service,
  * dynamic copyright year, and progressive scroll reveal.
  */

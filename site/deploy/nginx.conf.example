@@ -1,34 +1,34 @@
-# Nginx reverse proxy template for https://www.stomatolog-novi-sad.rs/
+# Nginx reverse proxy template for https://novadent-demo.example/
 # Replace SSL certificate paths with Let's Encrypt (Certbot) paths before enabling.
 # IMPORTANT: Never modify or remove client MX / SPF / DKIM DNS records when switching domains!
 
 server {
     listen 80;
     listen [::]:80;
-    server_name stomatolog-novi-sad.rs www.stomatolog-novi-sad.rs;
+    server_name novadent-demo.example novadent-demo.example;
 
     # Force HTTPS and canonical www hostname
-    return 301 https://www.stomatolog-novi-sad.rs$request_uri;
+    return 301 https://novadent-demo.example$request_uri;
 }
 
 server {
     listen 443 ssl http2;
     listen [::]:443 ssl http2;
-    server_name stomatolog-novi-sad.rs;
+    server_name novadent-demo.example;
 
-    ssl_certificate     /etc/letsencrypt/live/stomatolog-novi-sad.rs/fullchain.pem;
-    ssl_certificate_key /etc/letsencrypt/live/stomatolog-novi-sad.rs/privkey.pem;
+    ssl_certificate     /etc/letsencrypt/live/novadent-demo.example/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/novadent-demo.example/privkey.pem;
 
-    return 301 https://www.stomatolog-novi-sad.rs$request_uri;
+    return 301 https://novadent-demo.example$request_uri;
 }
 
 server {
     listen 443 ssl http2;
     listen [::]:443 ssl http2;
-    server_name www.stomatolog-novi-sad.rs;
+    server_name novadent-demo.example;
 
-    ssl_certificate     /etc/letsencrypt/live/stomatolog-novi-sad.rs/fullchain.pem;
-    ssl_certificate_key /etc/letsencrypt/live/stomatolog-novi-sad.rs/privkey.pem;
+    ssl_certificate     /etc/letsencrypt/live/novadent-demo.example/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/novadent-demo.example/privkey.pem;
     ssl_protocols       TLSv1.2 TLSv1.3;
     ssl_prefer_server_ciphers off;
 

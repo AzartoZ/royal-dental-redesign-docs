@@ -58,7 +58,7 @@ def _clean_phone(value: Any, *, required: bool) -> str | None:
     if cleaned is None:
         return None
     if not _PHONE_ALLOWED_RE.fullmatch(cleaned):
-        raise ValueError("Unesite ispravan broj telefona (npr. 063/39-54-32 ili +381 63 395 432).")
+        raise ValueError("Unesite ispravan broj telefona (npr. 060/000-0000 ili +381 60 000 0000).")
     digit_count = sum(ch.isdigit() for ch in cleaned)
     if digit_count < 6 or digit_count > 15:
         raise ValueError("Broj telefona mora sadržati između 6 i 15 cifara.")

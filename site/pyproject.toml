@@ -1,7 +1,7 @@
 [project]
 name = "royal-dental-novi-sad"
 version = "1.0.0"
-description = "FastAPI backend za Stomatološku ordinaciju Royal Dental — Dr Nebojša Ničić (Novi Sad)"
+description = "FastAPI backend za Stomatološku ordinaciju NovaDent Studio — dr Milan Kovačević (demo) (Novi Sad)"
 readme = "README.md"
 requires-python = ">=3.11,<3.14"
 dependencies = [

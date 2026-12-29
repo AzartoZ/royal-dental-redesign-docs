@@ -1,4 +1,4 @@
-"""FastAPI application entry point for Royal Dental Novi Sad."""
+"""FastAPI application entry point for NovaDent Studio Novi Sad."""
 
 from __future__ import annotations
 
@@ -98,7 +98,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         yield
 
     application = FastAPI(
-        title="Royal Dental Novi Sad API",
+        title="NovaDent Studio Novi Sad API",
         version="1.0.0",
         docs_url=None if cfg.is_production else "/docs",
         redoc_url=None if cfg.is_production else "/redoc",
@@ -158,7 +158,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
                 "error": "server_error",
                 "message": (
                     "Došlo je do greške pri obradi zahteva. "
-                    "Pozovite nas direktno na 063/39-54-32."
+                    "Pozovite nas direktno na 060/000-0000."
                 ),
             },
         )

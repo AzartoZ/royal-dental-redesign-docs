@@ -32,7 +32,7 @@ class EmailService:
 
     def send_appointment_notification(self, record: dict[str, Any]) -> str:
         subject = sanitize_header_value(
-            f"[Royal Dental] Novi zahtev za termin ({record['id']}) — {record['service']}",
+            f"[NovaDent Studio] Novi zahtev za termin ({record['id']}) — {record['service']}",
             field_name="subject",
         )
         reply_to = (
@@ -81,7 +81,7 @@ class EmailService:
 
     def send_contact_notification(self, record: dict[str, Any]) -> str:
         subject = sanitize_header_value(
-            f"[Royal Dental] Nova kontakt poruka ({record['id']}) — {record['full_name']}",
+            f"[NovaDent Studio] Nova kontakt poruka ({record['id']}) — {record['full_name']}",
             field_name="subject",
         )
         reply_to = sanitize_header_value(record["email"], field_name="reply_to")

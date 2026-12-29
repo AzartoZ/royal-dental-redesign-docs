@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Royal Dental Novi Sad — Main Stylesheet
+   NovaDent Studio Novi Sad — Main Stylesheet
    Mobile-first responsive layout (360px -> 1440px+), 3D UI depth, WCAG AA/AAA
    ========================================================================== */
 
@@ -1273,7 +1273,7 @@ ol {
   font-size: 0.96rem;
 }
 
-/* Editorial Split: Dr Nebojša Ničić & Ceradent */
+/* Editorial Split: dr Milan Kovačević (demo) & DemoLab Partner */
 .clinic-editorial-grid {
   display: grid;
   grid-template-columns: 1fr;

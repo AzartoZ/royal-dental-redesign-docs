@@ -1,4 +1,4 @@
-"""Comprehensive API and security tests for Royal Dental Novi Sad backend."""
+"""Comprehensive API and security tests for NovaDent Studio Novi Sad backend."""
 
 from __future__ import annotations
 
@@ -29,13 +29,13 @@ def _make_settings(
         app_env=app_env,
         app_host="127.0.0.1",
         app_port=8000,
-        public_site_url="https://www.stomatolog-novi-sad.rs",
+        public_site_url="https://novadent-demo.example",
         database_path=tmp_path / "data" / "test_royal_dental.db",
         outbox_dir=tmp_path / "data" / "outbox",
         static_dir=static_dir or (tmp_path / "static"),
-        contact_to_email="kontakt@stomatolog-novi-sad.rs",
+        contact_to_email="kontakt@novadent-demo.example",
         email_provider="local",
-        mail_from="noreply@stomatolog-novi-sad.rs",
+        mail_from="noreply@novadent-demo.example",
         resend_api_key="",
         smtp_host="",
         smtp_port=587,
@@ -134,9 +134,9 @@ def test_clinic_endpoint_verified_data(client: TestClient) -> None:
     assert response.status_code == 200
     data = response.json()
 
-    assert data["address"] == "Teodora Pavlovića 9, 21102 Novi Sad"
-    assert data["email"] == "kontakt@stomatolog-novi-sad.rs"
-    assert data["phone_e164"] == "+381 63 395 432"
+    assert data["address"] == "Bulevar Primera 12 (demo), 21000 Novi Sad"
+    assert data["email"] == "kontakt@novadent-demo.example"
+    assert data["phone_e164"] == "+381 60 000 0000"
     assert len(data["services"]) == 9
     assert len(data["pricing"]) == 5
     total_pricing_items = sum(len(cat["items"]) for cat in data["pricing"])
@@ -176,7 +176,7 @@ def test_create_appointment_valid_persists_sqlite_and_outbox(
     outbox_file = settings.outbox_dir / f"{data['booking_id']}.json"
     assert outbox_file.is_file()
     envelope = json.loads(outbox_file.read_text(encoding="utf-8"))
-    assert envelope["from"] == "noreply@stomatolog-novi-sad.rs"
+    assert envelope["from"] == "noreply@novadent-demo.example"
     assert envelope["reply_to"] == "marko@example.com"
     assert "<script>" not in envelope["html"]
     assert "&lt;script&gt;" in envelope["html"]

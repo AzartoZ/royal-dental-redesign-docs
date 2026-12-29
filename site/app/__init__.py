@@ -1,1 +1,1 @@
-"""Royal Dental Novi Sad — FastAPI backend package."""
+"""NovaDent Studio Novi Sad — FastAPI backend package."""

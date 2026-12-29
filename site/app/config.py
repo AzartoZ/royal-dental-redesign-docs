@@ -102,7 +102,7 @@ def load_settings(*, load_dotenv: bool = True) -> Settings:
     app_host = _get_env_first("APP_HOST", default="127.0.0.1")
     app_port = _get_int_first("APP_PORT", default=8000, minimum=1)
     public_site_url = _get_env_first(
-        "PUBLIC_SITE_URL", default="https://www.stomatolog-novi-sad.rs"
+        "PUBLIC_SITE_URL", default="https://novadent-demo.example"
     ).rstrip("/")
 
     database_path = _resolve_path(
@@ -114,13 +114,13 @@ def load_settings(*, load_dotenv: bool = True) -> Settings:
     static_dir = (BASE_DIR / "static").resolve()
 
     contact_to_email = _get_env_first(
-        "CONTACT_TO_EMAIL", default="kontakt@stomatolog-novi-sad.rs"
+        "CONTACT_TO_EMAIL", default="kontakt@novadent-demo.example"
     )
     email_provider = _get_env_first(
         "EMAIL_PROVIDER", "MAIL_PROVIDER", default="local"
     ).lower()
     mail_from = _get_env_first(
-        "MAIL_FROM", default="noreply@stomatolog-novi-sad.rs"
+        "MAIL_FROM", default="noreply@novadent-demo.example"
     )
     resend_api_key = _get_env_first("RESEND_API_KEY", default="")
     smtp_host = _get_env_first("SMTP_HOST", default="")

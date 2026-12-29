@@ -1,4 +1,4 @@
-"""Verified clinic data for Stomatološka ordinacija Royal Dental — Dr Nebojša Ničić.
+"""Verified clinic data for Stomatološka ordinacija NovaDent Studio — dr Milan Kovačević (demo).
 
 All entries are strictly sourced from verified public clinic information in
 projects/royal-dental-novi-sad/brief.md.
@@ -10,29 +10,29 @@ from copy import deepcopy
 from typing import Any
 
 CLINIC_DATA: dict[str, Any] = {
-    "name": "Stomatološka ordinacija Royal Dental — Dr Nebojša Ničić",
-    "short_name": "Royal Dental",
-    "lead_doctor": "dr Nebojša Ničić",
+    "name": "Stomatološka ordinacija NovaDent Studio — dr Milan Kovačević (demo)",
+    "short_name": "NovaDent Studio",
+    "lead_doctor": "dr Milan Kovačević (demo)",
     "city": "Novi Sad",
     "country": "Srbija",
-    "address": "Teodora Pavlovića 9, 21102 Novi Sad",
-    "phone_display": "063/39-54-32",
-    "phone_e164": "+381 63 395 432",
-    "phone_href": "tel:+38163395432",
-    "email": "kontakt@stomatolog-novi-sad.rs",
-    "email_href": "mailto:kontakt@stomatolog-novi-sad.rs",
-    "whatsapp_url": "https://wa.me/38163395432",
-    "viber_url": "viber://chat?number=%2B38163395432",
+    "address": "Bulevar Primera 12 (demo), 21000 Novi Sad",
+    "phone_display": "060/000-0000",
+    "phone_e164": "+381 60 000 0000",
+    "phone_href": "tel:+381600000000",
+    "email": "kontakt@novadent-demo.example",
+    "email_href": "mailto:kontakt@novadent-demo.example",
+    "whatsapp_url": "https://wa.me/381600000000",
+    "viber_url": "viber://chat?number=%2B381600000000",
     "maps_query_url": (
         "https://www.google.com/maps/search/?api=1&query="
-        "Teodora+Pavlovi%C4%87a+9,+21102+Novi+Sad"
+        "Novi+Sad,+Serbia"
     ),
     "free_first_exam": (
         "Prvi pregled je besplatan — uključuje konsultacije, "
         "analizu RTG snimaka i izradu plana terapije."
     ),
     "promise": "Intervencije bez bola.",
-    "lab_partner": "Ceradent",
+    "lab_partner": "DemoLab Partner",
     "working_hours": [
         {"days": "Ponedeljak, Sreda, Petak", "hours": "11:00–19:00"},
         {"days": "Utorak, Četvrtak", "hours": "10:00–18:00"},
@@ -53,7 +53,7 @@ CLINIC_DATA: dict[str, Any] = {
         {
             "number": "03",
             "title": "Najbolji materijali na tržištu",
-            "description": "Najbolji materijali na tržištu i uska saradnja sa laboratorijom Ceradent.",
+            "description": "Najbolji materijali na tržištu i uska saradnja sa laboratorijom DemoLab Partner.",
         },
     ],
     "services": [
@@ -73,7 +73,7 @@ CLINIC_DATA: dict[str, Any] = {
             "id": "zubna-tehnika",
             "name": "Zubna tehnika",
             "category": "Protetika i tehnika",
-            "summary": "Precizna izrada protetskih radova u uskoj saradnji sa laboratorijom Ceradent.",
+            "summary": "Precizna izrada protetskih radova u uskoj saradnji sa laboratorijom DemoLab Partner.",
         },
         {
             "id": "oralna-hirurgija",
@@ -186,7 +186,7 @@ CLINIC_DATA: dict[str, Any] = {
             "role": "Menadžer",
             "quote": (
                 "Već dvije godine ja i moja obitelj dolazimo u ordinaciju i nije nam problem "
-                "da putujemo do Novog Sada da bi sredili zube. Svaka preporuka za Dr. Ničića "
+                "da putujemo do Novog Sada da bi sredili zube. Svaka preporuka za dr Kovačevića "
                 "jer nam uvijek izađe u susret s terminima, a i sa cijenom. Novi zubi su mi prelijepi."
             ),
         },
@@ -196,7 +196,7 @@ CLINIC_DATA: dict[str, Any] = {
             "role": "Programer",
             "quote": (
                 "Moja devojka i ja dolazimo već duže vreme i uvek smo zadovoljni kvalitetom i cenom. "
-                "Zahvaljujem se doktoru Nebojši jer sam uz pomoć njega izgubio strah od zubara. "
+                "Zahvaljujem se doktoru Milanu jer sam uz pomoć njega izgubio strah od zubara. "
                 "Sve preporuke, uvek se osećamo kao kod kuće."
             ),
         },
@@ -205,7 +205,7 @@ CLINIC_DATA: dict[str, Any] = {
             "city": "Minhen",
             "role": "Prodavac",
             "quote": (
-                "U ordinaciji su mi urađene navlake na 6 zuba. Hvala puno doktoru Nebojši jer mi je "
+                "U ordinaciji su mi urađene navlake na 6 zuba. Hvala puno doktoru Milanu jer mi je "
                 "izašao u susret sa terminima i brzinom kojom je rad završen. Veliki pozdrav iz Minhena!"
             ),
         },
